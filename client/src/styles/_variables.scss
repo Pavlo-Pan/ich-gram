@@ -1,0 +1,36 @@
+:root {
+  --main: #ffffff;
+  --primaryBtn: #0095f6;
+  --textColor: #000000;
+  --darkGrey: #737373;
+  --darkGreyHover: #535252;
+  --formStroke: #dbdbdb;
+  --postLightGrey: #efefef;
+  --modalBack: rgba(0, 0, 0, 0.623);
+}
+
+[data-theme="dark"] {
+  --main: #121212;
+  --primaryBtn: #0095f6;
+  --textColor: #ffffff;
+  --darkGrey: #c7c7c7;
+  --darkGreyHover: #e0e0e0;
+  --formStroke: #3d3d3d;
+  --postLightGrey: #2a2a2a;
+  --modalBack: rgba(0, 0, 0, 0.8);
+}
+
+$main: var(--main);
+$primaryBtn: var(--primaryBtn);
+$textColor: var(--textColor);
+$darkGrey: var(--darkGrey);
+$darkGreyHover: var(--darkGreyHover);
+$formStroke: var(--formStroke);
+$postLightGrey: var(--postLightGrey);
+$modalBack: var(--modalBack);
+
+$sideBarW: 245px;
+$sideBarWR: 60px;
+
+$footerH: 158px;
+$footerHR: 60px;

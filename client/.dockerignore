@@ -1,0 +1,10 @@
+.env
+.node_modules
+.vscode
+.idea
+.DS_Store
+.env.*
+build
+dist
+.gitignore
+.git
